@@ -1,6 +1,6 @@
 FROM rockylinux/rockylinux:9
 
-ARG SIMPLESAMLPHP_VERSION="2.5.3.1"
+ARG SIMPLESAMLPHP_VERSION="2.5.5"
 ARG ATTRIBUTE_AGGREGATOR_URL="https://github.com/NII-cloud-operation/simplesamlphp-module-attributeaggregator"
 ARG ATTRIBUTE_AGGREGATOR_BRANCH="dev-2.x-gakunin-cloud-gateway"
 
